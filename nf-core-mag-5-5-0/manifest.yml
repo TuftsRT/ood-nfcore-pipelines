@@ -1,0 +1,8 @@
+---
+name: "mag 5.5.0"
+category: ""
+subcategory: "metagenomics"
+role: batch_connect
+description: |
+  Launch the nf-core pipeline [nf-core-mag](https://nf-co.re/mag)
+  version 5.5.0 through Open OnDemand.
